@@ -1,0 +1,14 @@
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\bin\Debug\net10.0\MetasEternas.exe
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\bin\Debug\net10.0\MetasEternas.deps.json
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\bin\Debug\net10.0\MetasEternas.runtimeconfig.json
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\bin\Debug\net10.0\MetasEternas.dll
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\bin\Debug\net10.0\MetasEternas.pdb
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\obj\Debug\net10.0\MetasEternas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\obj\Debug\net10.0\MetasEternas.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\obj\Debug\net10.0\MetasEternas.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\obj\Debug\net10.0\MetasEternas.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\obj\Debug\net10.0\MetasEternas.dll
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\obj\Debug\net10.0\refint\MetasEternas.dll
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\obj\Debug\net10.0\MetasEternas.pdb
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\obj\Debug\net10.0\MetasEternas.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\S06 Projeto Programa de Metas Eternas\MetasEternas\obj\Debug\net10.0\ref\MetasEternas.dll
